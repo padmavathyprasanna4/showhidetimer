@@ -1,0 +1,16 @@
+/* Show.css */
+
+.show-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 1.5rem;
+  background: #f7f7f7;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.show-container p {
+  font-size: 1.4rem;
+  margin-top: 1rem;
+}
